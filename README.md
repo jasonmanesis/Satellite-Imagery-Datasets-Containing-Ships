@@ -163,6 +163,42 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
     <td>:heavy_check_mark:</td>
     <td>:ballot_box_with_check:</td>
   </tr>
+  <tr>
+    <td>12</td>
+    <td>MSAR-1.0 (Large-Scale Multi-Class SAR Image Target Detection Dataset)</td>
+    <td>Chen et al.</td>
+    <td>2022</td>
+    <td>:heavy_check_mark:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+    <td>:ballot_box_with_check:</td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td>RSDD-SAR (Rotated Ship Detection Dataset in SAR Images)</td>
+    <td>Xu et al.</td>
+    <td>2022</td>
+    <td>:heavy_check_mark:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+    <td>⛔</td>
+  </tr>
+  <tr>
+    <td>14</td>
+    <td>SARDet-100K (Large-Scale Multi-Class SAR Object Detection Dataset)</td>
+    <td>Li et al.</td>
+    <td>2024</td>
+    <td>:heavy_check_mark:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+    <td>:ballot_box_with_check:</td>
+  </tr>
 </table>
 
 ---
@@ -329,6 +365,39 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Each label has a confidence metric associated with its length at HIGH, MEDIUM, or LOW.
 * Paper Link: https://arxiv.org/abs/2206.00897
 * Dataset Link: https://iuu.xview.us/   
+
+## 12. MSAR-1.0 (Large-Scale Multi-Class SAR Image Target Detection Dataset)<a name="MSAR-1.0"></a>
+* Comprises 28,449 SAR target detection slices sourced from the HISEA-1 and Gaofen-3 satellites.
+* Contains 60,396 annotated instances across 4 classes: 39,858 ships, 12,319 oil tanks, 6,368 aircraft, and 1,851 bridges.
+* Covers complex maritime and land environments —including ports, inshore, offshore, islands, airports, and urban areas— across quad-polarization modes (HH, HV, VH, and VV).
+* Standard image slices are 256×256 pixels, with select bridge slices sized at 2048×2048 pixels, stored as 3-channel grayscale 24-bit JPG files.
+* Annotations are provided as horizontal bounding boxes in XML format (target class plus Xmin, Xmax, Ymin, and Ymax coordinates), alongside additional large-scene HISEA-1 images.
+* Originally published as an online dataset via Journal of Radars (2022) and mirrored on ScienceDB (2.61 GB); free for academic research and teaching, while commercial use requires permission.
+* Paper Link: -
+* Dataset Link: https://doi.org/10.57760/sciencedb.j00240.00115
+
+## 13. RSDD-SAR (Rotated Ship Detection Dataset in SAR Images)<a name="RSDD-SAR"></a>
+* Built strictly from spaceborne imagery: 84 Gaofen-3 scenes, 41 TerraSAR-X scenes, and 2 uncropped large images (127 scenes total), totaling 7,000 slices and 10,263 annotated ship instances.
+* Standardized at 512×512 pixels; complex SAR data is converted to 32-bit float amplitude, converted to 8-bit integer, and expanded to 3-channel grayscale 24-bit JPG format for PASCAL VOC compatibility.
+* Covers multiple polarizations (HH, HV, VH, VV, DH, and DV) and imaging modes; summarized as 2–20 m resolution in the paper's dataset comparison table, though Table 2 lists raw GF-3 SS-mode scenes at 25 m.
+* Organized into `JPEGImages`, `Annotations`, `Imagesets`, and `JPEGValidation` (containing the 2 uncropped large images and annotations), split into 5,000 train and 2,000 test images (reported as 159 inshore and 1,841 offshore in downstream papers).
+* Uses XML annotations with the long-edge rotated bounding box (OBB) definition, including filename and polarization metadata; labels were created via automatic annotation followed by manual fine-tuning in `roLabelImg` with Google Earth correction.
+* Official archive (`RSDD-SAR.zip`, 1.24 GB) is hosted on radars.ac.cn; commercial use requires permission, and downloading requires portal registration or WeChat scan/registration.
+* Paper Link: https://www.rhhz.net/en/article/doi/10.12000/JR22007
+* Dataset Link: https://radars.ac.cn/web/data/getData?dataType=SDD-SAR
+
+## 14. SARDet-100K (Large-Scale Multi-Class SAR Object Detection Dataset)<a name="SARDet-100K"></a>
+* Accepted at NeurIPS 2024 (Spotlight); a merged and standardized benchmark (not a raw primary dataset) totaling 116,598 SAR images and 245,653 annotated instances (2.11 instances/image) across 6 classes: Aircraft, Ship, Car, Bridge, Tank, and Harbor.
+* Aggregates 10 existing public SAR datasets: 6 ship-bearing sources listed in this repo (`AIR_SARShip 1`, `AIR_SARShip 2`, `HRSID`, `MSAR`, `ShipDataset` / `SAR-Ship-Dataset`, and `SSDD`) plus 4 non-ship sources (`SADD`, `SAR-AIRcraft`, `OGSOD`, and `SIVED`).
+* Ship counts (from the per-class breakdown in CGAQ-DETR, 2025): 114,644 total ship instances (46.7% of all instances) across 93,373 train, 10,530 validation, and 10,741 test instances.
+* Spaceborne sources span C- and X-band imagery (HH, HV, VH, and VV polarizations) from Gaofen-3, Sentinel-1, TerraSAR-X, TanDEM-X, RadarSat-2, and HISEA-1; overall dataset resolutions span 0.1–25 m.
+* `AIR_SARShip 1`, `MSAR`, and `SAR-AIRcraft` are cropped into 512×512 patches with a 200-pixel overlap; images are preprocessed/denoised and annotations are unified into horizontal bounding boxes in COCO format (released alongside the MSFA pretraining framework).
+* Paper splits: 94,493 train, 10,492 validation, and 11,613 test images (104,985 train+val images total).
+* Airborne subset note: The `SIVED` car subset (1,044 images: 837 train / 104 val / 103 test; 12,013 instances) consists of airborne SAR synthetic slices (0.1 and 0.3 m, Ka/Ku/X bands, VV/HH); all ship-bearing sources are spaceborne.
+* Access note: Hosted on the author's Kaggle account (free login required), but test-set annotations are not provided (images only), leaving 103,903 annotated ship instances across Train and Val (90.6% of the paper's ship total). Official project license is Attribution-NonCommercial 4.0 International.
+* Paper Link: https://arxiv.org/abs/2403.06534
+* Dataset Link: https://www.kaggle.com/datasets/greatbird/sardet-100k
+
 ---  
 ---
 ## :eyes: Optical Satellite Datasets 
