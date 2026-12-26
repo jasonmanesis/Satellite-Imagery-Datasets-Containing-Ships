@@ -179,7 +179,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://ieeexplore.ieee.org/document/8124934 
 * Dataset Link: https://drive.google.com/file/d/1grDw3zbGjQKYPjOxv9-h4WSUctoUvu1O/view
 
-## 2. OpenSARship-1.0<a name="OpenSARship-1.0"></a> 
+## 2.1. OpenSARship-1.0<a name="OpenSARship-1.0"></a> 
 * OpenSARShip 1.0 is a medium-resolution ship dataset consisted of 11346 image chips cropped from a total of 41 Sentinel-1 images.
 * It covers mainly 5 ports in Asia and it has 17 types (AIS types) of ships in total.
 * The spatial resolutions of the images are 2.7 × 22 to 3.6 × 22 and 20 × 22 meters.
@@ -194,7 +194,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://ieeexplore.ieee.org/document/8067489 
 * Dataset Link: http://opensar.sjtu.edu.cn/Data/Search 
 
-## 3. OpenSARship-2.0<a name="OpenSARship-2.0"></a> 
+## 2.2. OpenSARship-2.0<a name="OpenSARship-2.0"></a> 
 * OpenSARShip 2.0 consists of 34528 image chips cropped from a total of 87 Sentinel-1 images.
 * The whole products are in the interferometric wide swath (IW) mode.
 * The OpenSARShip contains two available products of the IW mode: the single look complex (SLC) and the ground range detected (GRD) products.
@@ -208,7 +208,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://ieeexplore.ieee.org/document/8124929 
 * Dataset Link: http://opensar.sjtu.edu.cn/Data/Search 
 
-## 4. SAR-Ship-Dataset<a name="SAR-Ship-Dataset"></a>  
+## 3. SAR-Ship-Dataset<a name="SAR-Ship-Dataset"></a>  
 * It consists of 43819 ship chips of 256 × 256 pixels.
 * The specific dataset includes 59535 ship instances.
 * This dataset was created using 102 Chinese Gaofen-3 images and 108 Sentinel-1 images.
@@ -219,7 +219,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://www.mdpi.com/2072-4292/11/7/765 
 * Dataset Link: https://github.com/CAESAR-Radi/SAR-Ship-Dataset 
 
-## 5. AIR-SARShip-1.0<a name="AIR-SARShip-1.0"></a>  
+## 4.1. AIR-SARShip-1.0<a name="AIR-SARShip-1.0"></a>  
 * The AIR-SARShip-1.0 dataset is collected from the Gaofen-3 satellite, and contains 31 images of large scenes.
 * The imaging mode has both spotlight and strip modes. All images are in single polarization mode with a size of about 3000 × 3000 pixels.
 * The raw SAR images (3000 × 3000 pixels) cropped into 500 × 500 pixel sub-images. 
@@ -229,7 +229,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: http://radars.ie.ac.cn/en/article/doi/10.12000/JR19097 
 * Dataset Link: http://radars.ie.ac.cn/web/data/getData?dataType=SARDataset_en&pageType=en 
 
-## 6. AIR-SARShip-2.0 
+## 4.2. AIR-SARShip-2.0 
 * Dataset is collected from the Gaofen-3 satellite, and contains 300 images of large scenes.
 * The imaging mode has both spotlight and strip modes.
 * All images are in single polarization mode. 
@@ -239,7 +239,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: http://radars.ie.ac.cn/en/article/doi/10.12000/JR19097 
 * Dataset Link: http://radars.ie.ac.cn/web/data/getData?dataType=SARDataset_en&pageType=en 
 
-## 7. HRSID (High-Resolution SAR Images Dataset)<a name="HRSID"></a> 
+## 5. HRSID (High-Resolution SAR Images Dataset)<a name="HRSID"></a> 
 * The specific dataset contains 116 co-polarized and 20 cross-polarized SAR imageries.
 * The original imageries for constructing HRSID are 99 Sentinel-1B imageries, 36 TerraSAR-X and 1 TanDEM-X imageries.
 * The above 136 panoramic SAR imageries cropped to 5604 high-resolution SAR images.
@@ -253,7 +253,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://ieeexplore.ieee.org/abstract/document/9127939
 * Dataset Link: https://github.com/chaozhong2010/HRSID 
 
-## 8. LS-SSDD-v1.0 (Large-Scale SAR Ship Detection Dataset)<a name="LS-SSDD-v1.0"></a> 
+## 6. LS-SSDD-v1.0 (Large-Scale SAR Ship Detection Dataset)<a name="LS-SSDD-v1.0"></a> 
 * It consists of 15 large-scale SAR images, obtained from Sentinel-1 satellite, with size of 24000 × 16000 pixels.
 * These 15 large-scale SAR images were cut into 9000 sub-images with dimensions of 800 × 800 pixels.
 * The above 9000 images are in .jpeg format.
@@ -263,7 +263,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://www.mdpi.com/2072-4292/12/18/2997/html 
 * Dataset Link: https://github.com/TianwenZhang0825/LS-SSDD-v1.0-OPEN 
 
-## 9. FUSAR-Ship Dataset v1.0<a name="FUSAR-Ship"></a>  
+## 7. FUSAR-Ship Dataset v1.0<a name="FUSAR-Ship"></a>  
 * FUSAR-Ship dataset has a total of 15 ship categories, 98 ship subcategories, consisted of 126 GF-3 scenes covering various scenarios. The imaging mode of those 126 images is ultrafine strip-map (UFS) mode.
 * It includes over 5000 ship chips with AIS messages and some other types of marine targets and background clutters.
 * The above single-band ship images have dimensions of 512 × 512 pixels.
@@ -274,7 +274,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://link.springer.com/article/10.1007/s11432-019-2772-5 
 * Dataset Link: http://www.emwlab.fudan.edu.cn/resources/main.psp 
 
-## 10. SSDD (SAR Ship Detection Dataset) 2021<a name="SSDD1"></a> 
+## 8. SSDD (SAR Ship Detection Dataset) 2021<a name="SSDD1"></a> 
 * It consists of 1160 SAR images with dimensions of 500×350 pixels.
 * This specific dataset includes 2358 ship instances.
 * The spatial resolutions of SAR images are from 1 to 15 meters per pixel.
@@ -289,7 +289,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://www.mdpi.com/2072-4292/13/18/3690 
 * Dataset Link: https://drive.google.com/file/d/1glNJUGotrbEyk43twwB9556AdngJsynZ/view?usp=sharing 
 
-## 11. DSSDD (Dual-polarimetric SAR Ship Detection Dataset)<a name="DSSDD"></a> 
+## 9. DSSDD (Dual-polarimetric SAR Ship Detection Dataset)<a name="DSSDD"></a> 
 * The specific dataset contains 50 dual-polarimetric SAR images from Sentinel-1.
 * The above images were cropped to 1236 image slices with the size of 256x256 pixels.
 * These 1236 images have VV and VH polarizations which were then fused into R,G,B channels for the creation of the pseudo-color image.
@@ -303,7 +303,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://www.mdpi.com/1424-8220/21/24/8478
 * Dataset Link: https://github.com/liyiniiecas/A_Dual-polarimetric_SAR_Ship_Detection_Dataset   
 
-## 12. SRSDD-v1.0 (SAR Rotation Ship Detection Dataset)<a name="SRSDD-v1.0"></a> 
+## 10. SRSDD-v1.0 (SAR Rotation Ship Detection Dataset)<a name="SRSDD-v1.0"></a> 
 * It consists of 30 panoramic SAR tiles of the Chinese Gaofen-3 with a resolution of 1 m in range direction and azimuth.
 * These original SAR images are in spotlight (SL) mode with a HH and VV polarizations.
 * The above imageries were cropped to 666 smaller images with dimensions of 1024x1024 pixels.
@@ -320,7 +320,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://www.mdpi.com/2072-4292/13/24/5104
 * Dataset Link: https://pan.baidu.com/s/1EonxuMSDVCnICwSsfWjYew **password:aC1Q**       
 
-## 13. xView3-SAR (Multi-modal SAR Ship Detection + Characterization Dataset)<a name="xView3-SAR"></a> 
+## 11. xView3-SAR (Multi-modal SAR Ship Detection + Characterization Dataset)<a name="xView3-SAR"></a> 
 * 991 SAR scenes from Sentinel-1 at 20m resolution with 220,000+ vessel/non-vessel AIS-based annotations with length information.
 * Each xView3-SAR scene has additional, co-registered bathymetry, wind speed, wind quality, and other ancillary information.
 * The dataset has a total of ~1,422 gigapixels (4.7x larger than MS-COCO).
