@@ -1,7 +1,6 @@
-![GitHub latest commit](https://img.shields.io/maintenance/yes/2025?style=plastic&service=github)
-![GitHub latest commit](https://img.shields.io/github/last-commit/jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships?style=plastic&service=github)
-![Contributions](https://img.shields.io/badge/contributions-welcome-lightblue?style=plastic)
-![Contributions](https://img.shields.io/badge/license-MIT-lightblue?style=plastic)
+![GitHub last commit](https://img.shields.io/github/last-commit/jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships?style=plastic)
+![Contributions welcome](https://img.shields.io/badge/contributions-welcome-lightblue?style=plastic)
+[![License: MIT](https://img.shields.io/badge/license-MIT-lightblue?style=plastic)](./LICENSE)
 
 # **Satellite imagery datasets containing ships.**<a name="TOP"></a> 
 
@@ -13,7 +12,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 </p>
 
 # :satellite: Radar Satellite Datasets 
-## A) Table with available datasets:
+## A) Table with available datasets:<a id="sar-table"></a>
 <table border="1" align="center"> 
   <caption><b></b></caption> 
   <tr>
@@ -33,7 +32,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>1</td>
-    <td>SSDD (SAR Ship Detection Dataset)</td>
+    <td><a href="#ssdd">SSDD (SAR Ship Detection Dataset)</a></td>
     <td>Li et al.</td>
     <td>2017</td>
     <td>:heavy_check_mark:</td>
@@ -45,7 +44,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>2</td>
-    <td>OpenSARship-1.0, 2.0</td>
+    <td><a href="#opensarship1">OpenSARship-1.0, 2.0</a></td>
     <td>Huang et al.</td>
     <td>2017</td>
     <td>:heavy_check_mark:</td>
@@ -57,7 +56,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>  
   <tr>
     <td>3</td>
-    <td>SAR-Ship-Dataset</td>
+    <td><a href="#sarshipdataset">SAR-Ship-Dataset</a></td>
     <td>Wang et al.</td>
     <td>2019</td>
     <td>:heavy_check_mark:</td>
@@ -69,7 +68,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>4</td>
-    <td>AIR-SARShip-1.0, 2.0</td>
+    <td><a href="#airsarship1">AIR-SARShip-1.0, 2.0</a></td>
     <td>Sun et al.</td>
     <td>2019</td>
     <td>:heavy_check_mark:</td>
@@ -81,7 +80,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>  
   <tr>
     <td>5</td>
-    <td>HRSID (High-Resolution SAR Images Dataset)</td>
+    <td><a href="#hrsid">HRSID (High-Resolution SAR Images Dataset)</a></td>
     <td>Wei et al.</td>
     <td>2020</td>
     <td>:heavy_check_mark:</td>
@@ -93,7 +92,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>6</td>
-    <td>LS-SSDD-v1.0 (Large-Scale SAR Ship Detection Dataset)</td>
+    <td><a href="#lsssdd">LS-SSDD-v1.0 (Large-Scale SAR Ship Detection Dataset)</a></td>
     <td>Zhang et al.</td>
     <td>2020</td>
     <td>:heavy_check_mark:</td>
@@ -105,7 +104,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>  
   <tr>
     <td>7</td>
-    <td>FUSAR-Ship Dataset v1.0</td>
+    <td><a href="#fusar">FUSAR-Ship Dataset v1.0</a></td>
     <td>Hou et al.</td>
     <td>2020</td>
     <td>:x:</td>
@@ -117,7 +116,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>8</td>
-    <td>SSDD (SAR Ship Detection Dataset)</td>
+    <td><a href="#ssdd1">SSDD (SAR Ship Detection Dataset)</a></td>
     <td>Zhang et al.</td>
     <td>2021</td>
     <td>:heavy_check_mark:</td>
@@ -129,7 +128,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>  
   <tr>
     <td>9</td>
-    <td>DSSDD (Dual-polarimetric SAR Ship Detection Dataset)</td>
+    <td><a href="#dssdd">DSSDD (Dual-polarimetric SAR Ship Detection Dataset)</a></td>
     <td>Hu et al.</td>
     <td>2021</td>
     <td>:heavy_check_mark:</td>
@@ -141,7 +140,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>10</td>
-    <td>SRSDD-v1.0 (SAR Rotation Ship Detection Dataset)</td>
+    <td><a href="#srsdd">SRSDD-v1.0 (SAR Rotation Ship Detection Dataset)</a></td>
     <td>Lei et al.</td>
     <td>2021</td>
     <td>:heavy_check_mark:</td>
@@ -153,7 +152,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>  
   <tr>
     <td>11</td>
-    <td>xView3-SAR (Multi-modal SAR Ship Detection + Characterization Dataset)</td>
+    <td><a href="#xviewsar">xView3-SAR (Multi-modal SAR Ship Detection + Characterization Dataset)</a></td>
     <td>Paolo, Lin, Gupta, et al.</td>
     <td>2022</td>
     <td>:heavy_check_mark:</td>
@@ -165,7 +164,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>12</td>
-    <td>MSAR-1.0 (Large-Scale Multi-Class SAR Image Target Detection Dataset)</td>
+    <td><a href="#msar">MSAR-1.0 (Large-Scale Multi-Class SAR Image Target Detection Dataset)</a></td>
     <td>Chen et al.</td>
     <td>2022</td>
     <td>:heavy_check_mark:</td>
@@ -177,7 +176,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>13</td>
-    <td>RSDD-SAR (Rotated Ship Detection Dataset in SAR Images)</td>
+    <td><a href="#rssd">RSDD-SAR (Rotated Ship Detection Dataset in SAR Images)</a></td>
     <td>Xu et al.</td>
     <td>2022</td>
     <td>:heavy_check_mark:</td>
@@ -189,7 +188,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>14</td>
-    <td>SARDet-100K (Large-Scale Multi-Class SAR Object Detection Dataset)</td>
+    <td><a href="#sardet">SARDet-100K (Large-Scale Multi-Class SAR Object Detection Dataset)</a></td>
     <td>Li et al.</td>
     <td>2024</td>
     <td>:heavy_check_mark:</td>
@@ -204,7 +203,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 ---
 
 ## B) Information about the datasets:
-## 1. SSDD (SAR Ship Detection Dataset)<a name="SSDD"></a>
+## 1. SSDD (SAR Ship Detection Dataset)<a id="ssdd"></a>
 * It consists of 1160 SAR images with average dimensions of 500×500 pixels.
 * This specific dataset includes 2358 ship instances.
 * The spatial resolutions of SAR images are from 1 to 15 meters per pixel.
@@ -214,8 +213,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Every image corresponds to an .json file which contains each ship's pixel-based segmentation.
 * Paper Link: https://ieeexplore.ieee.org/document/8124934 
 * Dataset Link: https://drive.google.com/file/d/1grDw3zbGjQKYPjOxv9-h4WSUctoUvu1O/view
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 2.1. OpenSARship-1.0<a name="OpenSARship-1.0"></a> 
+## 2.1. OpenSARship-1.0<a id="opensarship1"></a> 
 * OpenSARShip 1.0 is a medium-resolution ship dataset consisted of 11346 image chips cropped from a total of 41 Sentinel-1 images.
 * It covers mainly 5 ports in Asia and it has 17 types (AIS types) of ships in total.
 * The spatial resolutions of the images are 2.7 × 22 to 3.6 × 22 and 20 × 22 meters.
@@ -229,8 +229,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Visualized data in greyscale have 8 bit color depth and are in .tiff format.
 * Paper Link: https://ieeexplore.ieee.org/document/8067489 
 * Dataset Link: http://opensar.sjtu.edu.cn/Data/Search 
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 2.2. OpenSARship-2.0<a name="OpenSARship-2.0"></a> 
+## 2.2. OpenSARship-2.0<a id="opensarship2"></a> 
 * OpenSARShip 2.0 consists of 34528 image chips cropped from a total of 87 Sentinel-1 images.
 * The whole products are in the interferometric wide swath (IW) mode.
 * The OpenSARShip contains two available products of the IW mode: the single look complex (SLC) and the ground range detected (GRD) products.
@@ -243,8 +244,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * For every Sentinel-1 SAR image, four subfolders provide the different formats of ship chips: original data, visualized data in greyscale, visualized data in pseudo-color, and calibrated data.
 * Paper Link: https://ieeexplore.ieee.org/document/8124929 
 * Dataset Link: http://opensar.sjtu.edu.cn/Data/Search 
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 3. SAR-Ship-Dataset<a name="SAR-Ship-Dataset"></a>  
+## 3. SAR-Ship-Dataset<a id="sarshipdataset"></a>  
 * It consists of 43819 ship chips of 256 × 256 pixels.
 * The specific dataset includes 59535 ship instances.
 * This dataset was created using 102 Chinese Gaofen-3 images and 108 Sentinel-1 images.
@@ -254,8 +256,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Each ship chip corresponds to an Extensible Markup Language (XML) file, indicating the ship's location, the ship chip name, and the image shape.
 * Paper Link: https://www.mdpi.com/2072-4292/11/7/765 
 * Dataset Link: https://github.com/CAESAR-Radi/SAR-Ship-Dataset 
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 4.1. AIR-SARShip-1.0<a name="AIR-SARShip-1.0"></a>  
+## 4.1. AIR-SARShip-1.0<a id="airsarship1"></a>  
 * The AIR-SARShip-1.0 dataset is collected from the Gaofen-3 satellite, and contains 31 images of large scenes.
 * The imaging mode has both spotlight and strip modes. All images are in single polarization mode with a size of about 3000 × 3000 pixels.
 * The raw SAR images (3000 × 3000 pixels) cropped into 500 × 500 pixel sub-images. 
@@ -264,8 +267,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The spatial resolutions of SAR images are 1 and 3 meters per pixel.
 * Paper Link: http://radars.ie.ac.cn/en/article/doi/10.12000/JR19097 
 * Dataset Link: http://radars.ie.ac.cn/web/data/getData?dataType=SARDataset_en&pageType=en 
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 4.2. AIR-SARShip-2.0 
+## 4.2. AIR-SARShip-2.0<a id="airsarship2"></a>  
 * Dataset is collected from the Gaofen-3 satellite, and contains 300 images of large scenes.
 * The imaging mode has both spotlight and strip modes.
 * All images are in single polarization mode. 
@@ -274,8 +278,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Each image corresponds to an .xml file, provides the detail information including the length and width dimensions, the category and the position of the target box.
 * Paper Link: http://radars.ie.ac.cn/en/article/doi/10.12000/JR19097 
 * Dataset Link: http://radars.ie.ac.cn/web/data/getData?dataType=SARDataset_en&pageType=en 
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 5. HRSID (High-Resolution SAR Images Dataset)<a name="HRSID"></a> 
+## 5. HRSID (High-Resolution SAR Images Dataset)<a id="hrsid"></a> 
 * The specific dataset contains 116 co-polarized and 20 cross-polarized SAR imageries.
 * The original imageries for constructing HRSID are 99 Sentinel-1B imageries, 36 TerraSAR-X and 1 TanDEM-X imageries.
 * The above 136 panoramic SAR imageries cropped to 5604 high-resolution SAR images.
@@ -288,8 +293,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Rotated bounding box annotations of HRSID are available at Baidu Cloud: https://pan.baidu.com/s/1FulIYUtJDWD-5EgBuHulTQ (Extraction code: rsdd)
 * Paper Link: https://ieeexplore.ieee.org/abstract/document/9127939
 * Dataset Link: https://github.com/chaozhong2010/HRSID 
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 6. LS-SSDD-v1.0 (Large-Scale SAR Ship Detection Dataset)<a name="LS-SSDD-v1.0"></a> 
+## 6. LS-SSDD-v1.0 (Large-Scale SAR Ship Detection Dataset)<a id="lsssdd"></a> 
 * It consists of 15 large-scale SAR images, obtained from Sentinel-1 satellite, with size of 24000 × 16000 pixels.
 * These 15 large-scale SAR images were cut into 9000 sub-images with dimensions of 800 × 800 pixels.
 * The above 9000 images are in .jpeg format.
@@ -298,8 +304,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Dataset images have VV and VH polarizations.
 * Paper Link: https://www.mdpi.com/2072-4292/12/18/2997/html 
 * Dataset Link: https://github.com/TianwenZhang0825/LS-SSDD-v1.0-OPEN 
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 7. FUSAR-Ship Dataset v1.0<a name="FUSAR-Ship"></a>  
+## 7. FUSAR-Ship Dataset v1.0<a id="fusar"></a>  
 * FUSAR-Ship dataset has a total of 15 ship categories, 98 ship subcategories, consisted of 126 GF-3 scenes covering various scenarios. The imaging mode of those 126 images is ultrafine strip-map (UFS) mode.
 * It includes over 5000 ship chips with AIS messages and some other types of marine targets and background clutters.
 * The above single-band ship images have dimensions of 512 × 512 pixels.
@@ -309,8 +316,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The matchup metadata is compiled in the file 'meta.csv' or 'meta.xls', which follow the format of: id mmsi length width polarMode centerLookAngle heightspace widthspace path.
 * Paper Link: https://link.springer.com/article/10.1007/s11432-019-2772-5 
 * Dataset Link: http://www.emwlab.fudan.edu.cn/resources/main.psp 
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 8. SSDD (SAR Ship Detection Dataset) 2021<a name="SSDD1"></a> 
+## 8. SSDD (SAR Ship Detection Dataset) 2021<a id="ssdd1"></a> 
 * It consists of 1160 SAR images with dimensions of 500×350 pixels.
 * This specific dataset includes 2358 ship instances.
 * The spatial resolutions of SAR images are from 1 to 15 meters per pixel.
@@ -324,8 +332,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The above annotations are in Pascal VOC and MS COCO dataset formats, exept of rotated bounding boxes, which are only available on Pascal VOC format.
 * Paper Link: https://www.mdpi.com/2072-4292/13/18/3690 
 * Dataset Link: https://drive.google.com/file/d/1glNJUGotrbEyk43twwB9556AdngJsynZ/view?usp=sharing 
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 9. DSSDD (Dual-polarimetric SAR Ship Detection Dataset)<a name="DSSDD"></a> 
+## 9. DSSDD (Dual-polarimetric SAR Ship Detection Dataset)<a id="dssdd"></a> 
 * The specific dataset contains 50 dual-polarimetric SAR images from Sentinel-1.
 * The above images were cropped to 1236 image slices with the size of 256x256 pixels.
 * These 1236 images have VV and VH polarizations which were then fused into R,G,B channels for the creation of the pseudo-color image.
@@ -338,8 +347,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   * Correspondingly, the BBox label is tagged as "bndbox", where "xmin", "xmax", "ymin", "ymax" refer to the top left corner and the lower right corner coordinates of a box, respectively.     
 * Paper Link: https://www.mdpi.com/1424-8220/21/24/8478
 * Dataset Link: https://github.com/liyiniiecas/A_Dual-polarimetric_SAR_Ship_Detection_Dataset   
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 10. SRSDD-v1.0 (SAR Rotation Ship Detection Dataset)<a name="SRSDD-v1.0"></a> 
+## 10. SRSDD-v1.0 (SAR Rotation Ship Detection Dataset)<a id="srsdd"></a> 
 * It consists of 30 panoramic SAR tiles of the Chinese Gaofen-3 with a resolution of 1 m in range direction and azimuth.
 * These original SAR images are in spotlight (SL) mode with a HH and VV polarizations.
 * The above imageries were cropped to 666 smaller images with dimensions of 1024x1024 pixels.
@@ -355,8 +365,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * For every instance, a "difficult" label is provided, which indicates whether the instance is difficult to be detected (1 for difficult, 0 for not difficult).
 * Paper Link: https://www.mdpi.com/2072-4292/13/24/5104
 * Dataset Link: https://pan.baidu.com/s/1EonxuMSDVCnICwSsfWjYew **password:aC1Q**       
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 11. xView3-SAR (Multi-modal SAR Ship Detection + Characterization Dataset)<a name="xView3-SAR"></a> 
+## 11. xView3-SAR (Multi-modal SAR Ship Detection + Characterization Dataset)<a id="xviewsar"></a> 
 * 991 SAR scenes from Sentinel-1 at 20m resolution with 220,000+ vessel/non-vessel AIS-based annotations with length information.
 * Each xView3-SAR scene has additional, co-registered bathymetry, wind speed, wind quality, and other ancillary information.
 * The dataset has a total of ~1,422 gigapixels (4.7x larger than MS-COCO).
@@ -365,8 +376,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Each label has a confidence metric associated with its length at HIGH, MEDIUM, or LOW.
 * Paper Link: https://arxiv.org/abs/2206.00897
 * Dataset Link: https://iuu.xview.us/   
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 12. MSAR-1.0 (Large-Scale Multi-Class SAR Image Target Detection Dataset)<a name="MSAR-1.0"></a>
+## 12. MSAR-1.0 (Large-Scale Multi-Class SAR Image Target Detection Dataset)<a id="msar"></a>
 * Comprises 28,449 SAR target detection slices sourced from the HISEA-1 and Gaofen-3 satellites.
 * Contains 60,396 annotated instances across 4 classes: 39,858 ships, 12,319 oil tanks, 6,368 aircraft, and 1,851 bridges.
 * Covers complex maritime and land environments —including ports, inshore, offshore, islands, airports, and urban areas— across quad-polarization modes (HH, HV, VH, and VV).
@@ -375,8 +387,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Originally published as an online dataset via Journal of Radars (2022) and mirrored on ScienceDB (2.61 GB); free for academic research and teaching, while commercial use requires permission.
 * Paper Link: -
 * Dataset Link: https://doi.org/10.57760/sciencedb.j00240.00115
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 13. RSDD-SAR (Rotated Ship Detection Dataset in SAR Images)<a name="RSDD-SAR"></a>
+## 13. RSDD-SAR (Rotated Ship Detection Dataset in SAR Images)<a id="rssd"></a>
 * Built strictly from spaceborne imagery: 84 Gaofen-3 scenes, 41 TerraSAR-X scenes, and 2 uncropped large images (127 scenes total), totaling 7,000 slices and 10,263 annotated ship instances.
 * Standardized at 512×512 pixels; complex SAR data is converted to 32-bit float amplitude, converted to 8-bit integer, and expanded to 3-channel grayscale 24-bit JPG format for PASCAL VOC compatibility.
 * Covers multiple polarizations (HH, HV, VH, VV, DH, and DV) and imaging modes; summarized as 2–20 m resolution in the paper's dataset comparison table, though Table 2 lists raw GF-3 SS-mode scenes at 25 m.
@@ -385,8 +398,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Official archive (`RSDD-SAR.zip`, 1.24 GB) is hosted on radars.ac.cn; commercial use requires permission, and downloading requires portal registration or WeChat scan/registration.
 * Paper Link: https://www.rhhz.net/en/article/doi/10.12000/JR22007
 * Dataset Link: https://radars.ac.cn/web/data/getData?dataType=SDD-SAR
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
-## 14. SARDet-100K (Large-Scale Multi-Class SAR Object Detection Dataset)<a name="SARDet-100K"></a>
+## 14. SARDet-100K (Large-Scale Multi-Class SAR Object Detection Dataset)<a id="sardet"></a>
 * Accepted at NeurIPS 2024 (Spotlight); a merged and standardized benchmark (not a raw primary dataset) totaling 116,598 SAR images and 245,653 annotated instances (2.11 instances/image) across 6 classes: Aircraft, Ship, Car, Bridge, Tank, and Harbor.
 * Aggregates 10 existing public SAR datasets: 6 ship-bearing sources listed in this repo (`AIR_SARShip 1`, `AIR_SARShip 2`, `HRSID`, `MSAR`, `ShipDataset` / `SAR-Ship-Dataset`, and `SSDD`) plus 4 non-ship sources (`SADD`, `SAR-AIRcraft`, `OGSOD`, and `SIVED`).
 * Ship counts (from the per-class breakdown in CGAQ-DETR, 2025): 114,644 total ship instances (46.7% of all instances) across 93,373 train, 10,530 validation, and 10,741 test instances.
@@ -397,11 +411,12 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Access note: Hosted on the author's Kaggle account (free login required), but test-set annotations are not provided (images only), leaving 103,903 annotated ship instances across Train and Val (90.6% of the paper's ship total). Official project license is Attribution-NonCommercial 4.0 International.
 * Paper Link: https://arxiv.org/abs/2403.06534
 * Dataset Link: https://www.kaggle.com/datasets/greatbird/sardet-100k
+<p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
 ---  
 ---
 ## :eyes: Optical Satellite Datasets 
-## A) Table with available datasets:
+## A) Table with available datasets:<a id="optical-table"></a>
 <table border="1" align="center"> 
   <caption><b></b></caption> 
   <tr>
@@ -421,7 +436,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>1</td>
-    <td>HRSC2016 (High Resolution Ship Collection 2016)</td>
+    <td><a href="#hrcs">HRSC2016 (High Resolution Ship Collection 2016)</a></td>
     <td>Liu et al.</td>
     <td>2016</td>
     <td>:heavy_check_mark:</td>
@@ -433,7 +448,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>2</td>
-    <td>Ships in Satellite Imagery Dataset</td>
+    <td><a href="#ships">Ships in Satellite Imagery Dataset</a></td>
     <td>Kaggle</td>
     <td>2017</td>
     <td>:x:</td>
@@ -445,7 +460,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>3</td>
-    <td>Airbus Ship Detection Challenge Dataset</td>
+    <td><a href="#airbus">Airbus Ship Detection Challenge Dataset</a></td>
     <td>Kaggle</td>
     <td>2018</td>
     <td>:heavy_check_mark:</td>
@@ -457,7 +472,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>4</td>
-    <td>xView Dataset</td>
+    <td><a href="#xview">xView Dataset</a></td>
     <td>Lam et al.</td>
     <td>2018</td>
     <td>:heavy_check_mark:</td>
@@ -469,7 +484,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>5</td>
-    <td>DOTA (Dataset for Object deTection in Aerial images)</td>
+    <td><a href="#dota">DOTA (Dataset for Object deTection in Aerial images)</a></td>
     <td>Xia et al.</td>
     <td>2018</td>
     <td>:heavy_check_mark:</td>
@@ -481,7 +496,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>6</td>
-    <td>TGRS-HRRSD (High-Resolution Remote Sensing object Detection)</td>
+    <td><a href="#tgrs">TGRS-HRRSD (High-Resolution Remote Sensing object Detection)</a></td>
     <td>Kaggle</td>
     <td>2018</td>
     <td>:heavy_check_mark:</td>
@@ -493,7 +508,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>7</td>
-    <td>MASATI-v2 (MAritime SATellite Imagery dataset)</td>
+    <td><a href="#masati">MASATI-v2 (MAritime SATellite Imagery dataset)</a></td>
     <td>Gallego et al.</td>
     <td>2018</td>
     <td>:heavy_check_mark:</td>
@@ -505,7 +520,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>8</td>
-    <td>DIOR (object Detection In Optical Remote sensing images)</td>
+    <td><a href="#dior">DIOR (object Detection In Optical Remote sensing images)</a></td>
     <td>Li et al.</td>
     <td>2019</td>
     <td>:heavy_check_mark:</td>
@@ -517,7 +532,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>9</td>
-    <td>FGSD (Fine-Grained Ship Detection)</td>
+    <td><a href="#fgsd">FGSD (Fine-Grained Ship Detection)</a></td>
     <td>Chen et al.</td>
     <td>2020</td>
     <td>:heavy_check_mark:</td>
@@ -529,7 +544,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>10</td>
-    <td>PSDS (Peruvian Ship Data Set) + MSDS (Mini Ship Data Set)</td>
+    <td><a href="#psds">PSDS (Peruvian Ship Data Set) + MSDS (Mini Ship Data Set)</a></td>
     <td>Cordova et al.</td>
     <td>2020</td>
     <td>:heavy_check_mark:</td>
@@ -541,7 +556,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>11</td>
-    <td>FGSCR-42 (Fine-Grained Ship Classification in Remote sensing images)</td>
+    <td><a href="#fgscr">FGSCR-42 (Fine-Grained Ship Classification in Remote sensing images)</a></td>
     <td>Di et al.</td>
     <td>2021</td>
     <td>:x:</td>
@@ -553,7 +568,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>12</td>
-    <td>ShipRSImageNet</td>
+    <td><a href="#shiprsimgnet">ShipRSImageNet</a></td>
     <td>Zhang et al.</td>
     <td>2021</td>
     <td>:heavy_check_mark:</td>
@@ -565,7 +580,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>13</td>
-    <td>S2-SHIPS</td>
+    <td><a href="#s2ships">S2-SHIPS</a></td>
     <td>Ciocarlan et al.</td>
     <td>2021</td>
     <td>:heavy_check_mark:</td>
@@ -577,7 +592,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>14</td>
-    <td>GF1-LRSD</td>
+    <td><a href="#gf1lrsd">GF1-LRSD</a></td>
     <td>Wu et al.</td>
     <td>2021</td>
     <td>:heavy_check_mark:</td>
@@ -589,7 +604,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>15</td>
-    <td>VHRShips</td>
+    <td><a href="#vhrships">VHRShips</a></td>
     <td>Kizilkaya et al.</td>
     <td>2022</td>
     <td>:heavy_check_mark:</td>
@@ -601,7 +616,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   </tr>
   <tr>
     <td>16</td>
-    <td>SDS (Dataset for Ship Detection and Segmentation)</td>
+    <td><a href="#sds">SDS (Dataset for Ship Detection and Segmentation)</a></td>
     <td>Lee et al.</td>
     <td>2022</td>
     <td>:heavy_check_mark:</td>
@@ -616,7 +631,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 ---
 
 ## B) Information about the datasets:
-## 1. HRSC2016 (High Resolution Ship Collection 2016)<a name="HRSC2016"></a>
+## 1. HRSC2016 (High Resolution Ship Collection 2016)<a id="hrcs"></a>
 * Dataset contains 1061 images which derived from Google Earth. 
 * The above 1061 images including 70 sea images with 90 samples and 991 sea-land images with 2886 samples.
 * The image spatial resolutions are between 0.4 m and 2 m. 
@@ -628,8 +643,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   *  Pixel-based segmentation.
 * Paper Link: https://www.scitepress.org/Papers/2017/61206/61206.pdf 
 * Dataset Link: https://www.kaggle.com/guofeng/hrsc2016 
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 2. Ships in Satellite Imagery Dataset<a name="Ships"></a> 
+## 2. Ships in Satellite Imagery Dataset<a id="ships"></a> 
 * The specific Dataset includes 4000 images labeled with either a "ship" or "no-ship" classification.
 * These 4000 images are in .png format and have dimensions of 80 × 80 pixels. 
 * The colour depth of the above 4000 images is 24 bit (8 bits per channel).
@@ -641,17 +657,19 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   * scene id: The unique identifier of the PlanetScope visual scene the image chip was extracted from. 
   * longitude_latitude: The longitude and latitude coordinates of the image center point, with values separated by a single underscore.
 * Dataset Link: https://www.kaggle.com/rhammell/ships-in-satellite-imagery 
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 3. Airbus Ship Detection Challenge Dataset<a name="Airbus"></a>  
+## 3. Airbus Ship Detection Challenge Dataset<a id="airbus"></a>  
 * The specific dataset consists of 192556 images with size of 768 × 768 pixels.
 * These 192556 images contain 81723 ship instances.
 * The above 192556 images have resolution of 96 dpi, and there are in .jpeg format.
 * The colour depth of these images is 24-bit (8 bits per channel).
 * For every one of these images there is a corresponding .csv file.
 * The above .csv file contains the encoded pixel coordinates of each ship's oriented rectangular mask, for every ship instance in the specific image.
-* Dataset Link: https://www.kaggle.com/c/airbus-ship-detection/data 
+* Dataset Link: https://www.kaggle.com/c/airbus-ship-detection/data
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p> 
 
-## 4. xView Dataset<a name="xView"></a>   
+## 4. xView Dataset<a id="xview"></a>   
 * The xView dataset contains 1 million objects across 60 classes in over 1400 km<sup>2</sup> of imagery and released by the Defense Innovation Unit Experimental (DIUx) and the National Geospatial-intelligence Agency (NGA).
 * It consists of 1414 large scene images (GeoTIFF format) with dimensions ranging from 2772 × 2678 to 5121 × 3023 pixels.
 * These data is collected from WorldView-3 satellites at 0.3 m ground sample distance.
@@ -666,8 +684,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   * COORDINATES : Coordinates in longitude-latitude form for bounding box points.
 * Paper Link: https://arxiv.org/abs/1802.07856 
 * Dataset Link: https://challenge.xviewdataset.org/download-links 
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 5. DOTA (Dataset for Object deTection in Aerial images)<a name="DOTA"></a>  
+## 5. DOTA (Dataset for Object deTection in Aerial images)<a id="dota"></a>  
 * It consists of 2806 images which they have dimensions of about 4000 × 4000 pixels. 
 * This dataset contains 15 different categories but only 14 main categories (because small vehicle and large vehicle are both subcategories of vehicle).
 * These 2806 images contain 43736 ship instances.
@@ -677,8 +696,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * For every instance, a "difficult" label is provided, which indicates whether the instance is difficult to be detected (1 for difficult, 0 for not difficult).
 * Paper Link: https://vision.cornell.edu/se3/wp-content/uploads/2018/03/2666.pdf 
 * Dataset Link: https://captain-whu.github.io/DOTA/dataset.html 
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 6. TGRS-HRRSD (High-Resolution Remote Sensing object Detection)<a name="TGRS"></a> 
+## 6. TGRS-HRRSD (High-Resolution Remote Sensing object Detection)<a id="tgrs"></a> 
 * It consists of 21761 images acquired from Google Earth and Baidu Map with the spatial resolution from 0.15m to 1.2 m.
 * There are 13 object categories and 55740 object instances in TGRS-HRRSD.
 * These 13 categories are: ship, airplane, baseball diamond, basketball court, bridge, crossroad, ground track field, harbor, parking lot, storage tank, T-junction, tennis court and vehicle.
@@ -687,8 +707,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Every image has a corresponding .xml file which contains the image's dimensions, the class name, and the 4 coordinates (of the lower left and upper right points) of each bounding box, for every instance that is shown in the image.
 * Paper Link: - 
 * Dataset Link: https://www.kaggle.com/haashaatif/tgrshrrsd-dataset 
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 7. MASATI-v2 (MAritime SATellite Imagery dataset)<a name="MASATI"></a>
+## 7. MASATI-v2 (MAritime SATellite Imagery dataset)<a id="masati"></a>
 * The specific dataset consists of 7389 images with average dimensions of 512 × 512 pixels.
 * The above 7389 images were obtained from Microsoft Bing maps and they are stored as .png format.
 * In this dataset, each image has been manually labeled according to the following seven classes: 
@@ -703,8 +724,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The above .xml files contain the image's dimensions and channels, instance's class name, and the four pairs of pixel coordinates for every instance's  corresponding bounding box.
 * Paper Link: https://www.mdpi.com/2072-4292/10/4/511 
 * Dataset Link: https://www.iuii.ua.es/datasets/masati/ 
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 8. DIOR(object Detection In Optical Remote sensing images)<a name="DIOR"></a>
+## 8. DIOR(object Detection In Optical Remote sensing images)<a id="dior"></a>
 * DIOR consists of 23463 optical remote sensing images and 192472 object instances that are manually labeled with axis‐aligned bounding boxes, covered by 20 common object categories.
 * The size of images in the dataset is 800 × 800 pixels and the spatial resolutions range from 0.5m to 30m.
 * The above images acquired from Google Earth.
@@ -712,8 +734,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Paper Link: https://arxiv.org/abs/1909.00133 
 * Dataset Link 1: https://pan.baidu.com/s/1Fc-zJtHy-6iIewvsKWPDnA 
 * Dataset Link 2: http://www.escience.cn/people/gongcheng/DIOR.html
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 9. FGSD (Fine-Grained Ship Detection)<a name="FGSD"></a>
+## 9. FGSD (Fine-Grained Ship Detection)<a id="fgsd"></a>
 * The specific dataset contains 2612 images from 17 large ports including China, Japan, the United States and Spain.
 * The above images have dimensions of 930 × 930 pixels and their spatial resolutions range from 0.12m to 1.93m.
 * These images contain 5634 ship instances.
@@ -726,24 +749,27 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Each image has a corresponding annotation file, which includes the source-port’s ID, the resolution and corresponding Google Earth's resolution level of the image.
 * Paper Link: https://arxiv.org/abs/2003.06832 
 * Dataset: mail to :  ckyan@bupt.edu.cn
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 10A. PSDS (Peruvian Ship Data Set)<a name="PSDS"></a>
+## 10A. PSDS (Peruvian Ship Data Set)<a id="psds"></a>
 * It consists of 1310 images with size of 900 × 900 pixels.
 * These 1310 images  include 9662 ship instances. 
 * PSDS is created from 22 satellite images of PERUSAT-1 with 0.7 m spatial resolution.
 * Every instance in the above images is labeled with a horizontal bounding box.
 * Paper Link: https://iopscience.iop.org/article/10.1088/1742-6596/1642/1/012003 
 * Dataset Link: -
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 10B. MSDS (Mini Ship Data Set)<a name="MSDS"></a>
+## 10B. MSDS (Mini Ship Data Set)<a id="msds"></a>
 * The specific dataset consists of generating 2993 images of 900 × 900 pixels.
 * MSDS has been generated using Google Earth satellite images.
 * The extracted 2993 images contain 4710 ship instances.
 * Every instance in the above images is labeled with a horizontal bounding box.
 * Paper Link: https://iopscience.iop.org/article/10.1088/1742-6596/1642/1/012003 
 * Dataset Link: -
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 11. FGSCR-42 (Fine-Grained Ship Classification in Remote sensing images)<a name="FGSCR"></a> 
+## 11. FGSCR-42 (Fine-Grained Ship Classification in Remote sensing images)<a id="fgscr"></a> 
 * It consists of 9320 optical satellite images in different spatial resolutions.
 * These images contain 9320 ship instances (its classification so: 1 image = 1 instance).
 * The size of images in FGSCR-42 ranges from about 50 × 50 to about 1500 × 1500 pixels. 
@@ -761,8 +787,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Images in this dataset are collected from multiple datasets such as DOTA, HRSC2016, NWPUVHR-10, etc.
 * Paper Link: https://www.mdpi.com/2072-4292/13/4/747 
 * Dataset Link: https://pan.baidu.com/s/1eXplDfB5fCBPm7WMcFKZkg **password: 9xx8**
-    
-## 12. ShipRSImageNet<a name="ShipRSImageNet"></a> 
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
+
+## 12. ShipRSImageNet<a id="shiprsimgnet"></a> 
 * ShipRSImageNet contains over 3435 images with 17573 ship instances, annotated with both horizontal and orientated bounding boxes.
 * The above 3435 images were obtained from various sensors, satellite platforms, locations, and seasons. 
 * Each image is around 930×930 pixels and contains ships with different scales, orientations, and aspect ratios. 
@@ -783,8 +810,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The above annotations are available in Pascal VOC and MS COCO dataset formats.   
 * Paper Link: https://ieeexplore.ieee.org/document/9512396 
 * Dataset Link: https://drive.google.com/file/d/1wApkaSoa9mXRfXQiq6lTtlVrv4cSc6vv/view   
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 13. S2-SHIPS<a name="S2ships"></a>
+## 13. S2-SHIPS<a id="s2ships"></a>
 * This dataset includes 16 L2A (BOA reflectance) images of coastline, ports, and the Suez canal. 
 * These images were derived from the original Sentinel-2 images and their dimensions are 1783 × 938 pixels.
 * The above images contain 1053 distinct ship instances with varying sizes from 100-5000 m<sup>2</sup>.
@@ -804,8 +832,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Also 6 pretrained backbones are provided (.pth files).
 * Paper Link: https://www.mdpi.com/2072-4292/13/21/4255
 * Dataset Link: https://drive.google.com/file/d/1zDgz6wr5kxikPR7o9nJ2IjMcaqwtiLLu/view  
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 14. GF1-LRSD<a name="GF1LRSD"></a> 
+## 14. GF1-LRSD<a id="gf1lrsd"></a> 
 * The images in this dataset were obtained from level 1A Gaofen-1 (WFV) scenes.
 * GF1-LRSD consists of 4406 images of size 512x512 pixels with 8-bit color depth.
 * The above images contain a total of 7172 ship instances.
@@ -814,8 +843,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Every rectangular box is defined by the coordinates of its top-left and the bottom-right points (xmin, ymin, xmax, ymax). 
 * Paper Link: https://www.mdpi.com/2072-4292/13/19/3890/html 
 * Dataset Link: -
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 15. VHRShips<a name="VHRShips"></a> 
+## 15. VHRShips<a id="vhrships"></a> 
 * VHRShips contains 6312 images from 52 locations collected from Google Earth. 
 * The above dataset includes 1000 images without a ship and 5312 images with single or multiple ships.
 * All images were collected at 500m eye altitude level and in the high-definition spatial resolution format (Google Earth).
@@ -828,8 +858,9 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Only the "navy" parent class contains 11 child classes (Frigate, Submarine, etc.). 
 * Paper Link: https://www.mdpi.com/2220-9964/11/8/445
 * Dataset Link: https://github.com/radres333/VHRShips
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
-## 16. SDS (Dataset for Ship Detection and Segmentation)<a name="SDS"></a>
+## 16. SDS (Dataset for Ship Detection and Segmentation)<a id="sds"></a>
 * The dataset contains 1984 images of harbors, shorelines, shallow waters, and vast oceans.
 * These data collected under various conditions such as shooting time, ship location, and climate variations.
 * The above images have dimensions of 3000 × 3000 pixels and were collected from the Google Earth platform.
@@ -844,6 +875,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The above segmentation masks contain a sea-land segmentation for all the available scenes.
 * Paper Link: https://www.mdpi.com/1424-8220/22/23/9491
 * Dataset Link: -
+<p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
 </div align="justify">    
 
