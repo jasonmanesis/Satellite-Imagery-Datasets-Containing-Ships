@@ -228,7 +228,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Visualized data in pseudo-color have 24 bit color depth (8 bits per channel) and are in .png format.
 * Visualized data in greyscale have 8 bit color depth and are in .tiff format.
 * Paper Link: https://ieeexplore.ieee.org/document/8067489 
-* Dataset Link: http://opensar.sjtu.edu.cn/Data/Search 
+* Dataset Link: https://opensar.sjtu.edu.cn/DataAndCodes.html
 <p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
 ## 2.2. OpenSARship-2.0<a id="opensarship2"></a> 
@@ -243,7 +243,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The image sizes range from 30 × 30 to 120 × 120 pixels.
 * For every Sentinel-1 SAR image, four subfolders provide the different formats of ship chips: original data, visualized data in greyscale, visualized data in pseudo-color, and calibrated data.
 * Paper Link: https://ieeexplore.ieee.org/document/8124929 
-* Dataset Link: http://opensar.sjtu.edu.cn/Data/Search 
+* Dataset Link: https://opensar.sjtu.edu.cn/DataAndCodes.html 
 <p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
 ## 3. SAR-Ship-Dataset<a id="sarshipdataset"></a>  
@@ -265,8 +265,8 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The above 6×6×31 = 1116 sub-images are in .tiff format.
 * Every image corresponds to a XML label file which includes image file name, pixel size, number of channels, resolution, category, and position of each target box.
 * The spatial resolutions of SAR images are 1 and 3 meters per pixel.
-* Paper Link: http://radars.ie.ac.cn/en/article/doi/10.12000/JR19097 
-* Dataset Link: http://radars.ie.ac.cn/web/data/getData?dataType=SARDataset_en&pageType=en 
+* Paper Link: https://radars.ac.cn/en/article/doi/10.12000/JR19097 
+* Dataset Link: https://radars.ac.cn/web/data/getData?newsColumnId=d25c94d7-8fe8-415f-a897-cb88657a8141&pageType=en
 <p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
 ## 4.2. AIR-SARShip-2.0<a id="airsarship2"></a>  
@@ -276,8 +276,8 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * In dataset, each image size is about 1000×1000 pixels, with .tiff format, single channel, 16-bit image depth.
 * The spatial resolutions of SAR images are 1 and 3 meters per pixel.
 * Each image corresponds to an .xml file, provides the detail information including the length and width dimensions, the category and the position of the target box.
-* Paper Link: http://radars.ie.ac.cn/en/article/doi/10.12000/JR19097 
-* Dataset Link: http://radars.ie.ac.cn/web/data/getData?dataType=SARDataset_en&pageType=en 
+* Paper Link: https://radars.ac.cn/en/article/doi/10.12000/JR19097 
+* Dataset Link: https://radars.ac.cn/web/data/getData?newsColumnId=74fe223a-0b01-4830-8d99-1ba276e67ad8&pageType=en 
 <p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
 ## 5. HRSID (High-Resolution SAR Images Dataset)<a id="hrsid"></a> 
@@ -302,7 +302,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Spatial resolution: No information available.
 * Every image has a corresponding .xml file which contains one bounding box for each one of image's instances.
 * Dataset images have VV and VH polarizations.
-* Paper Link: https://www.mdpi.com/2072-4292/12/18/2997/html 
+* Paper Link: https://www.mdpi.com/2072-4292/12/18/2997 
 * Dataset Link: https://github.com/TianwenZhang0825/LS-SSDD-v1.0-OPEN 
 <p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
@@ -642,7 +642,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   *  Rotated bounding box.
   *  Pixel-based segmentation.
 * Paper Link: https://www.scitepress.org/Papers/2017/61206/61206.pdf 
-* Dataset Link: https://www.kaggle.com/guofeng/hrsc2016 
+* Dataset Link: https://www.kaggle.com/datasets/guofeng/hrsc2016 
 <p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
 ## 2. Ships in Satellite Imagery Dataset<a id="ships"></a> 
@@ -656,7 +656,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
   * label: Valued 1 or 0, representing the "ship" class and "no-ship" class, respectively.
   * scene id: The unique identifier of the PlanetScope visual scene the image chip was extracted from. 
   * longitude_latitude: The longitude and latitude coordinates of the image center point, with values separated by a single underscore.
-* Dataset Link: https://www.kaggle.com/rhammell/ships-in-satellite-imagery 
+* Dataset Link: https://www.kaggle.com/datasets/rhammell/ships-in-satellite-imagery 
 <p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
 ## 3. Airbus Ship Detection Challenge Dataset<a id="airbus"></a>  
@@ -694,7 +694,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * In the dataset, each instance's location is annotated by a oriented quadrilateral bounding box [(x1, y1), (x2, y2), (x3, y3), (x4, y4)]. The first point of the bounding box (x1, y1) denotes the starting point, which refers to the top left corner of a ship.
 * Annotations for an image are saved in a text file with the same file name. In the first line, "imagesource" is given. In the second line, "gsd"(ground sample distance) is given. From third line to the last line in the annotation text file, annotation for each instance is given.
 * For every instance, a "difficult" label is provided, which indicates whether the instance is difficult to be detected (1 for difficult, 0 for not difficult).
-* Paper Link: https://vision.cornell.edu/se3/wp-content/uploads/2018/03/2666.pdf 
+* Paper Link: https://arxiv.org/abs/1711.10398 
 * Dataset Link: https://captain-whu.github.io/DOTA/dataset.html 
 <p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
@@ -706,7 +706,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The TGRS-HRRSD dataset contains 3975 ship instances.
 * Every image has a corresponding .xml file which contains the image's dimensions, the class name, and the 4 coordinates (of the lower left and upper right points) of each bounding box, for every instance that is shown in the image.
 * Paper Link: - 
-* Dataset Link: https://www.kaggle.com/haashaatif/tgrshrrsd-dataset 
+* Dataset Link: https://www.kaggle.com/datasets/haashaatif/tgrshrrsd-dataset 
 <p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
 ## 7. MASATI-v2 (MAritime SATellite Imagery dataset)<a id="masati"></a>
@@ -732,8 +732,8 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The above images acquired from Google Earth.
 * The 2702 of the 23463 images contain ~63000 ship instances.  
 * Paper Link: https://arxiv.org/abs/1909.00133 
-* Dataset Link 1: https://pan.baidu.com/s/1Fc-zJtHy-6iIewvsKWPDnA 
-* Dataset Link 2: http://www.escience.cn/people/gongcheng/DIOR.html
+* Dataset Link (BaiduNetDisk): https://pan.baidu.com/s/1iLKT0JQoKXEJTGNxt5lSMg
+* Dataset Link (Google Drive): https://drive.google.com/open?id=1UdlgHk49iu6WpcJ5467iT-UqNPpx__CC
 <p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
 ## 9. FGSD (Fine-Grained Ship Detection)<a id="fgsd"></a>
@@ -831,7 +831,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * This dataset contains 3 classes with ids ∈ {1, 3, 4} which are named 'Ship', 'Doubt' and 'Moored Ship' respectively.
 * Also 6 pretrained backbones are provided (.pth files).
 * Paper Link: https://www.mdpi.com/2072-4292/13/21/4255
-* Dataset Link: https://drive.google.com/file/d/1zDgz6wr5kxikPR7o9nJ2IjMcaqwtiLLu/view  
+* Dataset Link: https://github.com/alina2204/contrastive_SSL_ship_detection (Please contact ciocarlan.alina@gmail.com to access the dataset.)
 <p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 
 ## 14. GF1-LRSD<a id="gf1lrsd"></a> 
@@ -841,7 +841,7 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * The spatial resolution of the images equals to 16m per pixel.
 * For the annotation of the targets, horizontal rectangular boxes were used which follow the PASCAL VOC format.
 * Every rectangular box is defined by the coordinates of its top-left and the bottom-right points (xmin, ymin, xmax, ymax). 
-* Paper Link: https://www.mdpi.com/2072-4292/13/19/3890/html 
+* Paper Link: https://www.mdpi.com/2072-4292/13/19/3890 
 * Dataset Link: -
 <p align="right">(<a href="#optical-table">↑ back to Optical table</a>)</p>
 

@@ -1,0 +1,15 @@
+# Request timeout in seconds (slower academic and Chinese portals need headroom)
+timeout = 30
+
+# Retry transient network hiccups with exponential backoff
+max_retries = 3
+retry_wait_time = 3
+
+# Keep concurrency modest to reduce rate-limiting on shared hosts
+max_concurrency = 8
+
+# Only add URLs here AFTER confirming in a browser that they are live and
+# strictly blocking automated checks (e.g., Cloudflare 403). Keep a dated note.
+exclude = [
+  '^https://link\.springer\.com/article/10\.1007/s11432-019-2772-5$', # This Springer Nature service is currently unavailable
+]
