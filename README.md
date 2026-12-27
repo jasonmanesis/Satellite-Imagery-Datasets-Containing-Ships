@@ -1,6 +1,8 @@
 ![GitHub last commit](https://img.shields.io/github/last-commit/jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships?style=plastic)
 ![Contributions welcome](https://img.shields.io/badge/contributions-welcome-lightblue?style=plastic)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightblue?style=plastic)](./LICENSE)
+[![Link Checker](https://img.shields.io/github/actions/workflow/status/jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships/check-links.yml?branch=main&style=plastic&label=links)](https://github.com/jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships/actions/workflows/check-links.yml)
+
 
 # **Satellite imagery datasets containing ships.**<a name="TOP"></a> 
 
