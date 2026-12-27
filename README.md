@@ -315,7 +315,8 @@ If you find this repository useful, please consider giving it a ⭐ star. Your s
 * Dataset images have VV and HH polarizations.
 * The matchup metadata is compiled in the file 'meta.csv' or 'meta.xls', which follow the format of: id mmsi length width polarMode centerLookAngle heightspace widthspace path.
 * Paper Link: https://link.springer.com/article/10.1007/s11432-019-2772-5 
-* Dataset Link: http://www.emwlab.fudan.edu.cn/resources/main.psp 
+* Dataset Link (Baidu Cloud): https://pan.baidu.com/s/1JlaRUeFKq37flIjXZtQ0YQ (access code: c6ea)
+* Dataset Link (Google Drive): https://drive.google.com/file/d/1SOEMud9oUq69gxbfcBkOvtUkZ3LWEpZJ/view?usp=sharing
 <p align="right">(<a href="#sar-table">↑ back to SAR table</a>)</p>
 
 ## 8. SSDD (SAR Ship Detection Dataset) 2021<a id="ssdd1"></a> 
