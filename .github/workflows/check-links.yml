@@ -1,0 +1,35 @@
+name: Link Checker
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/lychee.toml"
+      - ".github/workflows/check-links.yml"
+  pull_request:
+    paths:
+      - "README.md"
+      - ".github/lychee.toml"
+      - ".github/workflows/check-links.yml"
+  schedule:
+    # 09:00 UTC on the 1st of every month
+    - cron: "0 9 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Check README links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config .github/lychee.toml --verbose --no-progress README.md
+          fail: true
+          jobSummary: true
